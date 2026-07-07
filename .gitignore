@@ -1,0 +1,38 @@
+## OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+## Build / output
+bin/
+obj/
+build/
+dist/
+out/
+
+## Logs / temp
+*.log
+*.tmp
+*.temp
+
+## Shader / graphics artifacts
+*.spv
+*.dxil
+*.cso
+*.pdb
+*.ilk
+*.cache
+
+## Python
+__pycache__/
+*.py[cod]
+
+## Node
+node_modules/
